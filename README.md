@@ -1,41 +1,51 @@
-### 💫 About Me:
-## 👋 Hola, soy Pablo Ifantidis (Jikaidoko)<br>
-### *Zen Monk | Newsroom Leader | AI & Blockchain Architect*<br>
+### Hi, I'm Pablo Ifantidis (Jikaidoko) 👋
 
-#### *"Al cocinar, no mires con ojos ordinarios. No pienses con sentimientos ordinarios."* — Dogen Zenji<br>
-##### Busco integrar la sabiduría humana, la ética de la hospitalidad  y la vanguardia tecnológica para construir sistemas financieros y sociales más justos y regenerativos.<br>
-### 🛠️ Tech Stach<br>
-Ecosistema  | Tecnologías
-------------- | -------------
-Blockchain & ReFi  | Solidity, Gnosis Chain, Web3.js, Smart Contracts, OpenZeppelin
-IA & Data Science  | Python, Machine Learning, AI Agents (Kaggle/Google), Data Analysis
-Gestión & Liderazgo | Project Management (Google), Agile/Scrum, Teal Organizations, Holacracy
-Fullstack  | Front: JavaScript, React - Back: Java (Spring), Python (Django)
+**Zen monk · Head of News at Argentina's public TV · Co-founder and tech lead of HoFi**
 
-### 🚀 Proyecto Destacado: HoFi (Holistic Finance)<br>
-HoFi es mi proyecto principal de Finanzas Holónicas diseñado para articular <br>economías comunitarias (familias, cooperativas y ecovillas) con finanzas regenerativas.<br>
-- 🧠 IA-Score de Equidad: Agentes de IA que monitorean la justicia en la distribución de tareas.<br>
-- 🆔 PoP Governance: Identidad descentralizada mediante Soulbound Tokens (SBT) para evitar la plutocracia.<br>
-- ☸️ Interoperabilidad ReFi: Pool de liquidez AMM para conectar tokens locales con el ecosistema global.<br><br>
-### 🧘‍♂️ Sobre mí: La Intersección de Mundos<br>
-#### Zen & Liderazgo: <br>
-Soy monje zen de la escuela Soto. Esta práctica informa mi capacidad para liderar equipos de alto rendimiento bajo presión <br>(como en mi rol de Jefe de Noticias en la TV Pública Argentina) con calma y presencia plena.<br>
-#### Gestión Cultural:  <br>
-Presidente de la Cooperativa El Archibrazo, donde aplico autogestión y economías colaborativas.<br>
-#### Formación:   <br>
-Vengo del mundo del cine (ENERC) y el periodismo documental (UNTREF), lo que me da una capacidad narrativa única <br>para documentar procesos técnicos complejos.<br>
+> "When cooking, do not see with ordinary eyes; do not think with ordinary feelings." — Dōgen Zenji, *Tenzo Kyōkun*
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com.1136875800445063229) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/pabloifantidis) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pabloifantidis) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pablo-ifantidis) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:andralis@yahoo.com) 
+I build open tools that let communities decide together, keep their data, and verify what was promised to them. My work joins three practices: cooperative governance, contemplative practice and software.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=plastic&logo=solidity&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=plastic&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=plastic&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=plastic&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=plastic&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=plastic&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=plastic&logo=adobeindesign&logoColor=FF3366) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=plastic&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=plastic&logo=mocha&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=plastic&logo=jest&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=plastic&logo=opensea&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=plastic&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jikaidoko&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=jikaidoko&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jikaidoko&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### 🌱 What I'm working on
 
----
-[![](https://visitcount.itsvg.in/api?id=jikaidoko&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Verifiable consent for digital infrastructure.** An open toolkit so communities facing data centers, dams or mining can know their territory's data, deliberate in depth, say no by private and verifiable vote, and, if they say yes, audit every agreed condition. It starts on paper: a 21-card deliberation game co-designed in the [ESTO network](#), first used for a real decision by Archibrazo Cooperative in June 2026.
+- **[HoFi Protocol](https://github.com/jikaidoko)** (co-founder and technical lead, with Luna Mouriño). A regenerative care economy for families, cooperatives and ecovillages, now built on Cardano. Its core modules:
+  - **Consensus:** group decisions with publicly verifiable tallies, optional zero-knowledge private voting (Midnight) and decisions recorded on Cardano's testnet. An objection blocks consent.
+  - **Amparo:** an anonymous reporting prototype that proves repeat filings without revealing who filed them.
+  - **Passport:** a privacy-preserving identity service that gives other services only pseudonyms.
+- **[Prisma](#)**, an AT Protocol hub network by Tabs, Paul and Basit, where I build the Vault app and the AppView.
+- **Biopueblo data sovereignty proposal:** a community computing complex with run-of-river energy and productive heat in Mainqué, Río Negro. [Project site](https://ollon-kimun.vercel.app/).
 
-<!-- Created with GPRM ( https://gprm.itsvg.in ) -->
+HoFi's code is being opened under Apache-2.0 in 2027, after a privacy review.
+
+### 🧘 Where I come from
+
+- **Archibrazo Cooperative** ([archibrazo.org](https://archibrazo.org)): founder and president. 17 years as a formally constituted cooperative, 12 active members deciding by consensus in a weekly assembly; live music, community theater, workshops and neighborhood networks.
+- **Canal 7, Argentina's public broadcaster:** 20 years on staff; for the last six, Head of News (executive producer) of the morning newscast, leading a team of 25.
+- **Zen:** Sōtō Zen monk; nearly two years as head monk of a monastery in Japan, where I learned to hold silence as part of a decision.
+- **Training:** film (ENERC) and documentary journalism (UNTREF). I've been programming for four years.
+
+### 🛠️ Stack I use today
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-316192?style=flat&logo=postgresql&logoColor=white)
+![Cardano](https://img.shields.io/badge/Cardano-0033AD?style=flat&logo=cardano&logoColor=white)
+![Aiken](https://img.shields.io/badge/Aiken-smart%20contracts-1a1a1a?style=flat)
+![Midnight](https://img.shields.io/badge/Midnight-Compact%20(ZK)-1a1a1a?style=flat)
+![AT Protocol](https://img.shields.io/badge/AT%20Protocol-0085FF?style=flat&logo=bluesky&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white)
+
+Earlier work with Solidity, Web3.js, Java (Spring) and Django.
+
+### 🌐 Find me
+
+[LinkedIn](https://linkedin.com/in/pablo-ifantidis) · [Instagram](https://instagram.com/pabloifantidis) · [Facebook](https://facebook.com/pabloifantidis) · [Discord](https://discord.com/users/1136875800445063229) · [Email](mailto:andralis@yahoo.com)
+
+*Hablo español e inglés. ¡Escribime en el idioma que prefieras!*
